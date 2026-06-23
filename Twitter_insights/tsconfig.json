@@ -1,13 +1,14 @@
 {
   "compilerOptions": {
-    "target": "ESNext",
+    "target": "ES2020",
     "module": "CommonJS",
-    "outDir": "./dist",
+    "moduleResolution": "node",
     "esModuleInterop": true,
+    "resolveJsonModule": true,
     "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true
+    "strict": false,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "dist"
   },
-  "lib": ["esnext", "dom"],
-  "include": ["src/**/*", "**/*.d.ts"],
-  "exclude": ["node_modules", "**/*.spec.ts"]
+  "include": ["src/**/*.ts"]
 }

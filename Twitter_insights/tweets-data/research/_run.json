@@ -1,0 +1,23 @@
+{
+  "topic": "how neuralink is performing these days",
+  "goal": "What Neuralink has achieved so far and what scrutiny they are currently facing if any, what are thier goals of 2026",
+  "queries": [
+    {
+      "phrase": "Neuralink (\"brain-computer interface\" OR \"clinical trials\" OR neurotechnology OR \"successful implants\" OR \"data transfer\" OR \"medical breakthroughs\" OR #neuralinkprogress) -giveaway -nft -horoscope"
+    },
+    {
+      "phrase": "Neuralink (\"animal testing\" OR \"ethics concerns\" OR \"safety issues\" OR \"public backlash\" OR \"regulatory hurdles\" OR controversy OR #neuralinkcontroversy) -giveaway -nft -horoscope"
+    },
+    {
+      "phrase": "Neuralink (\"human trials\" OR \"wider applications\" OR \"market launch\" OR \"advanced technology\" OR neuroprosthetics OR \"enhanced communication\" OR #neuralinkfuture) -giveaway -nft -horoscope"
+    }
+  ],
+  "lang": "en",
+  "perQuery": 10,
+  "searchTab": "LATEST",
+  "anchor": [
+    "Neuralink"
+  ],
+  "location": "",
+  "within": 30
+}

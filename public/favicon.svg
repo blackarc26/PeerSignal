@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- hard offset shadow -->
+  <rect x="12" y="15" width="40" height="40" rx="7" fill="#FF007F"/>
+  <!-- chunky cyan block with thick black border -->
+  <rect x="8" y="11" width="40" height="40" rx="7" fill="#00E5FF" stroke="#0B0F19" stroke-width="4"/>
+  <!-- signal bars -->
+  <g fill="#0B0F19">
+    <rect x="15" y="36" width="4.5" height="9"/>
+    <rect x="22" y="31" width="4.5" height="14"/>
+    <rect x="29" y="25" width="4.5" height="20"/>
+    <rect x="36" y="19" width="4.5" height="26"/>
+  </g>
+</svg>

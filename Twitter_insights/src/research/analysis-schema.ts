@@ -1,11 +1,6 @@
 /**
- * Research analysis contract (topic-agnostic).
- *
- * Each tweet is reduced to two clearly-separated layers:
- *   1. RAW emotional signal  — emotion, sentiment, intensity (what they feel)
- *   2. GPT INSIGHT           — theme, insight, impact, opportunity (what it means)
- *
- * This separation is surfaced directly in the dashboard.
+ * Research analysis contract (topic-agnostic). Separates RAW emotional signal
+ * (emotion, sentiment, intensity) from GPT INSIGHT (theme, insight, opportunity).
  */
 
 export const EMOTIONS = [
@@ -31,40 +26,23 @@ export const SENTIMENTS = ["positive", "negative", "neutral", "mixed"] as const;
 export type Sentiment = (typeof SENTIMENTS)[number];
 
 export type TweetAnalysis = {
-  // --- relevance ---
-  /** Is the tweet actually about the research topic (vs. coincidental match)? */
   relevant: boolean;
-  /** First-person lived experience, vs. news/jokes/commentary? */
   personal_experience: boolean;
-
-  // --- RAW emotional signal ---
-  /** Dominant raw emotion. */
+  /** The concise ANSWER this tweet gives to the research question. */
+  reason: string;
+  /** Short canonical label for that answer, for aggregation (e.g. "too busy"). */
+  reason_category: string;
   emotion: Emotion;
-  /** Overall sentiment polarity. */
   sentiment: Sentiment;
-  /** Emotional intensity 0..1. */
   intensity: number;
-
-  // --- GPT insight ---
-  /** Short lowercase sub-theme label for aggregation (e.g. "burnout", "grief"). */
   theme: string;
-  /** Plain restatement of what the tweet literally says. */
   surface_summary: string;
-  /** The deeper insight / root cause beneath the surface. */
   insight: string;
-  /** The lived impact or consequence. */
   impact: string;
-  /** An unmet need or opportunity this reveals, if any ("" if none). */
   opportunity: string;
-
-  // --- meta ---
-  /** Confidence in this analysis, 0..1. */
   confidence: number;
-  /** Would this person likely welcome a thoughtful follow-up? */
   likely_open_to_conversation: boolean;
-  /** A specific, empathetic, non-generic follow-up question grounded in the tweet. */
   follow_up_question: string;
-  /** 1-4 salient verbatim phrases driving the signal. */
   key_phrases: string[];
 };
 
@@ -74,6 +52,8 @@ export const ANALYSIS_JSON_SCHEMA = {
   properties: {
     relevant: { type: "boolean" },
     personal_experience: { type: "boolean" },
+    reason: { type: "string" },
+    reason_category: { type: "string" },
     emotion: { type: "string", enum: EMOTIONS as unknown as string[] },
     sentiment: { type: "string", enum: SENTIMENTS as unknown as string[] },
     intensity: { type: "number" },
@@ -90,6 +70,8 @@ export const ANALYSIS_JSON_SCHEMA = {
   required: [
     "relevant",
     "personal_experience",
+    "reason",
+    "reason_category",
     "emotion",
     "sentiment",
     "intensity",
@@ -116,6 +98,10 @@ RELEVANCE
 - relevant: false if the tweet only coincidentally matches and isn't really about the topic (ads, lyrics, spam, unrelated context).
 - personal_experience: true only for first-person lived experience (not news, jokes, or commentary about others).
 
+ANSWER THE RESEARCH QUESTION (most important)
+- reason: in one short phrase, what ANSWER does this tweet give to the research question? E.g. for "why do people forget birthdays": "too busy with work", "lost touch with the person", "didn't want to bother them", "no reminder". If the tweet doesn't answer it, use "".
+- reason_category: a SHORT canonical label (1-3 lowercase words) bucketing that answer so it can be counted across tweets. Reuse the SAME label for the same idea (e.g. always "too busy", not sometimes "busy" / "no time"). Use "n/a" if there is no answer.
+
 RAW EMOTIONAL SIGNAL (what they feel — stay close to the text)
 - emotion: the single dominant emotion from the allowed set. "mixed" only when two are clearly co-present; "unknown" when not inferable.
 - sentiment: overall polarity (positive / negative / neutral / mixed).
@@ -140,6 +126,8 @@ Be honest and calibrated. Never invent details not supported by the tweet.`;
 export const FALLBACK_ANALYSIS: TweetAnalysis = {
   relevant: false,
   personal_experience: false,
+  reason: "",
+  reason_category: "n/a",
   emotion: "unknown",
   sentiment: "neutral",
   intensity: 0,

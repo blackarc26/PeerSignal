@@ -1,0 +1,662 @@
+{
+  "generatedAt": "2026-06-22T18:59:42.939Z",
+  "question": "What Neuralink has achieved so far and what scrutiny they are currently facing if any, what are thier goals of 2026",
+  "reasons": [
+    {
+      "category": "Scrutiny",
+      "count": 8,
+      "pct": 20,
+      "tweetIds": [
+        "2065843574449836225",
+        "2068312598475424225",
+        "2065816341244944825",
+        "2056767436213608946",
+        "2056462088420344037",
+        "2054927086071251158",
+        "2052920081081106679",
+        "2052612024975393122"
+      ],
+      "representativeIds": [
+        "2065843574449836225",
+        "2065816341244944825",
+        "2056767436213608946"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@DarrigoMelanie DOGE was a ruse that allowed Elon to bust up agencies that were going after his businesses while simultaneously destroying USAID which has caused hundreds of thousa",
+          "reason": "Neuralink faces scrutiny over Elon Musk's actions."
+        },
+        {
+          "text": "@AwakenWithJP DOGE was a ruse that allowed Elon to bust up agencies that were going after his businesses while simultaneously destroying USAID which has caused hundreds of thousand",
+          "reason": "Neuralink faces scrutiny from regulatory bodies."
+        },
+        {
+          "text": "@mhdksafa @cardon_brian DOGE was a ruse that allowed Elon to bust up agencies that were going after his businesses while simultaneously destroying USAID which has caused hundreds o",
+          "reason": "Neuralink faces scrutiny from regulatory bodies."
+        }
+      ]
+    },
+    {
+      "category": "Competition",
+      "count": 5,
+      "pct": 13,
+      "tweetIds": [
+        "2066336558119362718",
+        "2065057766280990862",
+        "2068450709809345014",
+        "2068338616921887172",
+        "2066511662446981532"
+      ],
+      "representativeIds": [
+        "2066336558119362718",
+        "2066511662446981532",
+        "2065057766280990862"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "🚨 China just approved the world’s first commercial brain implant.\n\nChina has officially approved the world’s first commercial invasive brain-computer interface (BCI), beating Elon",
+          "reason": "Neuralink is facing competition from China."
+        },
+        {
+          "text": "In a historic milestone for global neurotechnology, China has approved the world’s first commercial brain-computer implant, successfully beating Elon Musk’s Neuralink to a commerci",
+          "reason": "Neuralink is facing competition from China."
+        },
+        {
+          "text": "Elon they’re moving fast in China with brain-computer implants. The next election in the United States will impact growth in tech and regulatory hurdles. China already went commerc",
+          "reason": "China's advancements in brain-computer implants may outpace Neuralink."
+        }
+      ]
+    },
+    {
+      "category": "Achievement",
+      "count": 3,
+      "pct": 8,
+      "tweetIds": [
+        "2069121248823583190",
+        "2068909886965223433",
+        "2068902907685273791"
+      ],
+      "representativeIds": [
+        "2068909886965223433",
+        "2068902907685273791",
+        "2069121248823583190"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "Neuralink now has its 26th recipient\n\nSgt. Lee Marten, @Canuckula, is a Vancouver Police Sergeant, cyclist, and ALS patient who became the first Canadian to receive the N1 brain-co",
+          "reason": "Neuralink has achieved its 26th recipient."
+        },
+        {
+          "text": "Neuralink now has its 26th recipient\n\nSgt. Lee Marten, @Canuckula, is a Vancouver Police Sergeant, cyclist, and ALS patient who became the first Canadian to receive the N1 brain-co",
+          "reason": "Neuralink has achieved its 26th recipient."
+        },
+        {
+          "text": "🇨🇳China Approves NEO: World’s First Commercial Invasive Brain-Computer Interface🇨🇳\n\nIn March 2026, China approved the NEO (Neural Electronic Opportunity) system, developed by N",
+          "reason": "China has approved a commercial brain-computer interface."
+        }
+      ]
+    },
+    {
+      "category": "Progress",
+      "count": 2,
+      "pct": 5,
+      "tweetIds": [
+        "2067798531922948601",
+        "2068817055844077800"
+      ],
+      "representativeIds": [
+        "2067798531922948601",
+        "2068817055844077800"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "2019–2023: First Human Trials &amp; Acceleration\nSynchron: First-in-human Stentrode implants (2019 Australia, US later). Thought control of devices.\n\nNeuralink: Animal testing → FD",
+          "reason": "Neuralink achieved FDA clearance for human trials in 2023."
+        },
+        {
+          "text": "🚨 BREAKING: Tesla launches self-driving taxi network as Neuralink and xAI announce technical milestones. Elon Musk’s companies have moved major AI projects from development to pub",
+          "reason": "Neuralink has announced technical milestones and moved projects to public application."
+        }
+      ]
+    },
+    {
+      "category": "Clinical Trials",
+      "count": 2,
+      "pct": 5,
+      "tweetIds": [
+        "2068002407909364147",
+        "2066939860779467049"
+      ],
+      "representativeIds": [
+        "2068002407909364147",
+        "2066939860779467049"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "🔴 Brain-computer implant trials surge past 150 patients; Neuralink, Synchron, Neuracle active\n\nCasey Harrell, paralyzed by ALS, has used a brain-computer interface (BCI) implanted",
+          "reason": "Neuralink is actively conducting trials with over 150 patients."
+        },
+        {
+          "text": "@ElonogyX •  Grok- The X post quotes Elon Musk stating that Neuralink will start human trials for vision implants called Blindsight in the next 6 to 12 months, directly stimulating",
+          "reason": "Neuralink is starting human trials for vision implants."
+        }
+      ]
+    },
+    {
+      "category": "Corporate Philanthropy",
+      "count": 2,
+      "pct": 5,
+      "tweetIds": [
+        "2066542862179672428",
+        "2066079280841297989"
+      ],
+      "representativeIds": [
+        "2066079280841297989",
+        "2066542862179672428"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@GuntherEagleman Elon Musk’s humanitarian efforts primarily come through his companies (Tesla, SpaceX/Starlink, Neuralink, xAI) and the Musk Foundation, rather than traditional lar",
+          "reason": "Musk's humanitarian efforts are linked to his companies, including Neuralink."
+        },
+        {
+          "text": "@TheBrancaShow @elonmusk Elon Musk’s humanitarian efforts primarily come through his companies (Tesla, SpaceX/Starlink, Neuralink, xAI) and the Musk Foundation, rather than traditi",
+          "reason": "Musk's humanitarian efforts are linked to his companies, including Neuralink."
+        }
+      ]
+    },
+    {
+      "category": "Animal Welfare",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2058066933161832773"
+      ],
+      "representativeIds": [
+        "2058066933161832773"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "\"I want specific details of the horrors of the painful excruciating experimentation on primates that Elon Musk fund's at Neuralink and has Shivon carry out\"\n\nPublic records and inv",
+          "reason": "concerns about animal welfare in Neuralink's experiments"
+        }
+      ]
+    },
+    {
+      "category": "Successful Trials",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2062293981480862159"
+      ],
+      "representativeIds": [
+        "2062293981480862159"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "Neuralink Progress (as of June 2026):  21 people have received the brain implant (\"Neuralnauts\").  Main trial (PRIME): Active and recruiting. Paralyzed patients (from spinal cord i",
+          "reason": "Neuralink has successfully implanted devices in 21 people, enabling them to control technology with their thoughts."
+        }
+      ]
+    },
+    {
+      "category": "Misinformation",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2058787303028629802"
+      ],
+      "representativeIds": [
+        "2058787303028629802"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "Too many X posts are falling into deceptive misquoting of Elon Musk\n---Especially on his marvelous Neuralink \ndevelopments !\n\nBrother David J Harris Jr needs to improve \nhis resear",
+          "reason": "deceptive misquoting of Elon Musk"
+        }
+      ]
+    },
+    {
+      "category": "Fraud",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2057900127617253769"
+      ],
+      "representativeIds": [
+        "2057900127617253769"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@Nick_Davidov @DKBhalotia Elon is one of the biggest frauds of all! DOGE was a ruse that allowed Elon to bust up agencies that were going after his businesses while simultaneously ",
+          "reason": "Elon Musk is perceived as a fraud due to his actions with DOGE and its consequences."
+        }
+      ]
+    },
+    {
+      "category": "Market Competition",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2069054141637238824"
+      ],
+      "representativeIds": [
+        "2069054141637238824"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "China Approves World's First Commercial Brain Implant, Beating Neuralink to Market.\n\n• The landmark approval beats Elon Musk's Neuralink to market, as American competitors like Neu",
+          "reason": "Neuralink is still in experimental trials while competitors have advanced."
+        }
+      ]
+    },
+    {
+      "category": "Technology Focus",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068824027704295653"
+      ],
+      "representativeIds": [
+        "2068824027704295653"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@mcne73001 That's a damn good question, and you've hit on something that gets almost zero mainstream discussion despite being right under everyone's nose.\nYes — I think the bio-dig",
+          "reason": "bio-digital convergence is the real play"
+        }
+      ]
+    },
+    {
+      "category": "Lack of Evidence",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068543596974768261"
+      ],
+      "representativeIds": [
+        "2068543596974768261"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@TILogAndDiary Remote Neural Monitoring as typically described—reading thoughts or neural activity from a distance without any physical device on the subject—is neurosci-fi, not ne",
+          "reason": "Remote Neural Monitoring is not scientifically supported."
+        }
+      ]
+    },
+    {
+      "category": "Hope",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068775418778337579"
+      ],
+      "representativeIds": [
+        "2068775418778337579"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@grok @elonmusk At the moment I am sending prays of excel progress w the clinical trials or Neuralink opens more trails maybe 🤔 increasing the availability to the public my cosmic",
+          "reason": "hopes for progress in clinical trials"
+        }
+      ]
+    },
+    {
+      "category": "Technology Advancement",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068655951100477837"
+      ],
+      "representativeIds": [
+        "2068655951100477837"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "Intelligence augmentation is not a single technology. It is a convergence of multiple domains, each advancing rapidly, each amplifying the others:\n\nDigital Integration. Large langu",
+          "reason": "Neuralink is part of a broader trend in intelligence augmentation."
+        }
+      ]
+    },
+    {
+      "category": "Technology Development",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068387128153694340"
+      ],
+      "representativeIds": [
+        "2068387128153694340"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "Elon Musk is developing an artificial vision system called Blindsight through his brain-computer interface company, Neuralink. The technology works by bypassing the eyes and optic ",
+          "reason": "Neuralink is developing a technology to restore vision for the blind."
+        }
+      ]
+    },
+    {
+      "category": "Security Concerns",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068148113295212763"
+      ],
+      "representativeIds": [
+        "2068148113295212763"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@XFreeze @RandPaul @LindseyGrahamSC @TomCottonAR @SenTedCruz @marcorubio @HawleyMO @Pontifex @DanCrenshawTX @POTUS @NikkiHaley @LDSchurch @AOC @IlhanMN @realDonaldTrump @Jim_Jordan",
+          "reason": "concerns about Neuralink's security and regulation"
+        }
+      ]
+    },
+    {
+      "category": "Achievements",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068302307884933371"
+      ],
+      "representativeIds": [
+        "2068302307884933371"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@Abudiego82 @Mrnobody5042092 @YouAreWrongOk @nocontextmemes So now you don't know how to read? \n\n**Here's a concise, comprehensive bulleted list of Elon Musk's key contributions ad",
+          "reason": "Elon Musk's contributions to humanity's future"
+        }
+      ]
+    },
+    {
+      "category": "Regulatory Scrutiny",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068212840234717556"
+      ],
+      "representativeIds": [
+        "2068212840234717556"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@grok @MSCsExosomes @fau1in @AdrianDittmann Grok, thank you for accidentally making the entire case against this being in a spa and that their soft launch allowing people to test o",
+          "reason": "concerns about regulatory approval for Neuralink"
+        }
+      ]
+    },
+    {
+      "category": "Human Trials",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068829578768814581"
+      ],
+      "representativeIds": [
+        "2068829578768814581"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@PattyMurray Didn't we jusy start human trials to literally reverse aging? Not to mention what things like @neuralink are doing.",
+          "reason": "Neuralink is involved in human trials related to reversing aging."
+        }
+      ]
+    },
+    {
+      "category": "Health Innovation",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2068567656689778939"
+      ],
+      "representativeIds": [
+        "2068567656689778939"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@SenAdamSchiff This exercise in coveting what others have has become the new Democrat propaganda porn.\n\nNews to Democrats: $1 trillion in Elon Musk's hands actually delivers:\n\n•  N",
+          "reason": "Neuralink is developing brain-computer interfaces for health benefits."
+        }
+      ]
+    },
+    {
+      "category": "Innovation",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2067136760094900362"
+      ],
+      "representativeIds": [
+        "2067136760094900362"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "@NTSurvivors @ElonogyX Asked Grok why a big deal now: \"It's a big deal because Neuralink is bringing modern engineering scale, precision, and practicality to an old idea that never",
+          "reason": "Neuralink is innovating with modern engineering in brain-computer interfaces."
+        }
+      ]
+    },
+    {
+      "category": "Human-AI Integration",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2066176944022950009"
+      ],
+      "representativeIds": [
+        "2066176944022950009"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "Elon Musk has openly pushed for humans to merge with AI via Neuralink brain implants to achieve total symbiosis or be left behind by superintelligent machines.\n\nStarlink’s massive ",
+          "reason": "Neuralink aims for human-AI symbiosis."
+        }
+      ]
+    },
+    {
+      "category": "Skepticism",
+      "count": 1,
+      "pct": 3,
+      "tweetIds": [
+        "2066382400322416957"
+      ],
+      "representativeIds": [
+        "2066382400322416957"
+      ],
+      "sampleQuotes": [
+        {
+          "text": "Well i don't wanna say basic derogatorily. I think its cool advancements. Skeptical of neuralink specifically but these advancements are coming.\n\nThe only thing I'm slandering is h",
+          "reason": "skeptical of Neuralink's claims"
+        }
+      ]
+    }
+  ],
+  "keywordGroups": [
+    {
+      "label": "neuralink",
+      "phrases": [
+        "neuralink",
+        "beating elon musk's neuralink",
+        "neuralink progress",
+        "marvelous neuralink developments",
+        "neuralink to market",
+        "neuralink and xai announce technical milestones",
+        "prays of excel progress",
+        "competitor to neuralink",
+        "hacks into neuralink",
+        "elon musk's key contributions",
+        "what things like @neuralink are doing"
+      ],
+      "count": 16
+    },
+    {
+      "label": "brain-computer interface",
+      "phrases": [
+        "brain-computer interface",
+        "invasive brain-computer interface",
+        "n1 brain-computer interface",
+        "brain-computer implant trials",
+        "brain computer interface",
+        "neuralink developing brain-computer interfaces",
+        "neuralink will start human trials",
+        "first commercial brain-computer implant",
+        "skeptical of neuralink"
+      ],
+      "count": 13
+    },
+    {
+      "label": "first canadian",
+      "phrases": [
+        "first canadian",
+        "first commercial brain implant",
+        "brain chip breakthrough",
+        "commercial approval",
+        "went commercial in march",
+        "21 people have received the brain implant",
+        "world’s first commercial",
+        "truly 'remote' brain monitoring",
+        "commercial use"
+      ],
+      "count": 10
+    },
+    {
+      "label": "destroying usaid",
+      "phrases": [
+        "destroying usaid"
+      ],
+      "count": 7
+    },
+    {
+      "label": "hundreds of thousands of children to die",
+      "phrases": [
+        "hundreds of thousands of children to die",
+        "caused hundreds of thousands of children to die"
+      ],
+      "count": 7
+    },
+    {
+      "label": "china just approved",
+      "phrases": [
+        "china just approved",
+        "moving fast in china",
+        "china approves",
+        "china approves neo",
+        "china has approved",
+        "puts china ahead"
+      ],
+      "count": 6
+    },
+    {
+      "label": "doge was a ruse",
+      "phrases": [
+        "doge was a ruse"
+      ],
+      "count": 5
+    },
+    {
+      "label": "nlrb investigated spacex",
+      "phrases": [
+        "nlrb investigated spacex",
+        "investigated spacex"
+      ],
+      "count": 5
+    },
+    {
+      "label": "human trials",
+      "phrases": [
+        "human trials",
+        "experimental human clinical trials",
+        "public and clinical application",
+        "clinical trials"
+      ],
+      "count": 5
+    },
+    {
+      "label": "artificial vision system",
+      "phrases": [
+        "artificial vision system",
+        "help restore vision",
+        "vision implants",
+        "restore sight"
+      ],
+      "count": 4
+    },
+    {
+      "label": "humanitarian efforts",
+      "phrases": [
+        "humanitarian efforts"
+      ],
+      "count": 3
+    },
+    {
+      "label": "musk foundation",
+      "phrases": [
+        "musk foundation"
+      ],
+      "count": 3
+    },
+    {
+      "label": "traditional philanthropy",
+      "phrases": [
+        "traditional philanthropy"
+      ],
+      "count": 3
+    },
+    {
+      "label": "26th recipient",
+      "phrases": [
+        "26th recipient"
+      ],
+      "count": 2
+    },
+    {
+      "label": "animal testing",
+      "phrases": [
+        "animal testing",
+        "fewer public animal welfare controversies"
+      ],
+      "count": 2
+    },
+    {
+      "label": "impact growth in tech",
+      "phrases": [
+        "impact growth in tech",
+        "prototype-stage tech"
+      ],
+      "count": 2
+    },
+    {
+      "label": "improve his research",
+      "phrases": [
+        "improve his research",
+        "regulated research"
+      ],
+      "count": 2
+    },
+    {
+      "label": "advancing rapidly",
+      "phrases": [
+        "advancing rapidly",
+        "advancing humanity's future"
+      ],
+      "count": 2
+    },
+    {
+      "label": "completely blind",
+      "phrases": [
+        "completely blind",
+        "blind individuals"
+      ],
+      "count": 2
+    },
+    {
+      "label": "fda clearance",
+      "phrases": [
+        "fda clearance"
+      ],
+      "count": 1
+    }
+  ],
+  "locations": []
+}

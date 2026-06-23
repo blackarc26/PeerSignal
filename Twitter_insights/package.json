@@ -3,61 +3,32 @@
   "description": "Twitter emotional-research platform (scraper + GPT analysis)",
   "version": "2.7.1",
   "license": "MIT",
-  "author": "Helmi Satria",
-  "publishConfig": {
-    "registry": "https://registry.npmjs.org/",
-    "@helmisatria:registry": "https://npm.pkg.github.com/"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/helmisatria/tweet-harvest.git"
-  },
-  "files": [
-    "dist/"
-  ],
-  "dependencies": {
-    "@playwright/test": "1.41.1",
-    "@types/minimist": "^1.2.5",
-    "chalk": "^5.6.2",
-    "commander": "^14.0.2",
-    "dayjs": "^1.11.19",
-    "dotenv": "^16.6.1",
-    "lodash": "^4.17.21",
-    "minimist": "^1.2.8",
-    "openai": "^6.42.0",
-    "papaparse": "^5.5.3",
-    "playwright-extra": "^4.3.6",
-    "prompts": "^2.4.2",
-    "puppeteer-extra-plugin-stealth": "^2.11.2",
-    "xlsx": "^0.18.5",
-    "yargs": "^18.0.0",
-    "znv": "^0.5.0",
-    "zod": "^3.25.76"
-  },
-  "devDependencies": {
-    "@swc/core": "^1.15.5",
-    "@types/lodash": "^4.17.21",
-    "@types/papaparse": "^5.5.2",
-    "@types/prompts": "^2.4.9",
-    "@types/yargs": "^17.0.35",
-    "ts-node": "^10.9.2",
-    "ts-node-dev": "^2.0.0",
-    "tsup": "^8.5.1",
-    "typescript": "^5.9.3"
-  },
-  "bin": {
-    "tweet-harvest": "dist/bin.js",
-    "tweet-harvest-gephi": "dist/scripts/convert-source-target.js"
-  },
   "scripts": {
-    "postinstall": "npx playwright install chromium",
-    "start": "ts-node src/crawl.ts",
     "dev": "npx tsx src/dev.ts",
     "collect": "npx tsx src/research/collect.ts",
     "merge": "npx tsx src/research/merge.ts",
     "analyze": "npx tsx src/research/analyze.ts",
-    "build": "tsup",
-    "prepublish": "pnpm build"
+    "generate": "npx tsx src/research/generate-queries.ts"
   },
-  "packageManager": "pnpm@10.28.2+sha512.41872f037ad22f7348e3b1debbaf7e867cfd448f2726d9cf74c08f19507c31d2c8e7a11525b983febc2df640b5438dee6023ebb1f84ed43cc2d654d2bc326264"
+  "dependencies": {
+    "@playwright/test": "1.41.1",
+    "chalk": "^5.6.2",
+    "dayjs": "^1.11.19",
+    "dotenv": "^16.6.1",
+    "lodash": "^4.17.21",
+    "openai": "^6.42.0",
+    "papaparse": "^5.5.3",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "xlsx": "^0.18.5",
+    "znv": "^0.5.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.21",
+    "@types/node": "^20.14.0",
+    "@types/papaparse": "^5.5.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  }
 }

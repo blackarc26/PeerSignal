@@ -1,13 +1,5 @@
 /**
- * Birthday Research — merge & deduplicate.
- *
- * Reads every per-query CSV in `tweets-data/research/raw/` and collapses them
- * into a single master dataset keyed by tweet `id_str`. A single tweet can be
- * surfaced by multiple queries (e.g. both "spent my birthday alone" and
- * "alone on my birthday"); rather than discarding that signal, we keep one row
- * per tweet and record every query/category that matched it.
- *
- * Run standalone:  npx tsx src/research/merge.ts
+ * Research — merge & deduplicate per-query CSVs into one dataset keyed by id_str.
  */
 
 import * as fs from "fs";
@@ -26,19 +18,13 @@ type TweetRow = Record<string, string>;
 
 function readCsv(filePath: string): TweetRow[] {
   const content = fs.readFileSync(filePath, "utf8");
-  const parsed = Papa.parse<TweetRow>(content, {
-    header: true,
-    skipEmptyLines: true,
-  });
+  const parsed = Papa.parse<TweetRow>(content, { header: true, skipEmptyLines: true });
   return parsed.data.filter((row) => row && row.id_str);
 }
 
-/** Merge a unique list of values, preserving order, joined by "; ". */
 function appendUnique(existing: string | undefined, value: string | undefined): string {
   const set = new Set(
-    (existing ? existing.split(";") : [])
-      .map((v) => v.trim())
-      .filter(Boolean)
+    (existing ? existing.split(";") : []).map((v) => v.trim()).filter(Boolean)
   );
   if (value && value.trim()) set.add(value.trim());
   return Array.from(set).join("; ");
@@ -49,10 +35,7 @@ export function mergeRawTweets(): MergeResult {
     throw new Error(`No raw data directory found at ${RAW_DIR}. Run the collector first.`);
   }
 
-  const files = fs
-    .readdirSync(RAW_DIR)
-    .filter((f) => f.endsWith(".csv") && !f.endsWith(".old.csv"));
-
+  const files = fs.readdirSync(RAW_DIR).filter((f) => f.endsWith(".csv") && !f.endsWith(".old.csv"));
   if (!files.length) {
     throw new Error(`No per-query CSV files found in ${RAW_DIR}. Run the collector first.`);
   }
@@ -68,7 +51,6 @@ export function mergeRawTweets(): MergeResult {
       const existing = byId.get(id);
 
       if (!existing) {
-        // First time we see this tweet: seed the matched-query aggregates.
         byId.set(id, {
           ...row,
           matched_queries: row.source_query || "",
@@ -76,7 +58,6 @@ export function mergeRawTweets(): MergeResult {
           match_count: "1",
         });
       } else {
-        // Seen before via another query: accumulate which queries surfaced it.
         existing.matched_queries = appendUnique(existing.matched_queries, row.source_query);
         existing.matched_categories = appendUnique(existing.matched_categories, row.category);
         existing.match_count = String(
@@ -87,7 +68,6 @@ export function mergeRawTweets(): MergeResult {
   }
 
   const merged = Array.from(byId.values());
-  // Sort most-corroborated tweets first (matched by the most distinct queries).
   merged.sort((a, b) => Number(b.match_count) - Number(a.match_count));
 
   const csv = Papa.unparse(merged, { quotes: true, skipEmptyLines: true });
@@ -102,11 +82,10 @@ export function mergeRawTweets(): MergeResult {
   };
 }
 
-// Allow running directly: `npx tsx src/research/merge.ts`
 if (require.main === module) {
   const result = mergeRawTweets();
   console.info(
     `Merged ${result.totalRows} raw rows → ${result.uniqueCount} unique tweets ` +
-      `(${result.duplicateCount} duplicates collapsed).\nMaster dataset: ${result.outputPath}`
+      `(${result.duplicateCount} duplicates collapsed).\nDataset: ${result.outputPath}`
   );
 }

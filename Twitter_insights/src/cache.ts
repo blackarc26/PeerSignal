@@ -1,7 +1,14 @@
-export enum CACHE_KEYS {
-  GOT_TWEETS = "got_tweets",
-}
+export const CACHE_KEYS = {
+  GOT_TWEETS: "GOT_TWEETS",
+} as const;
 
-type CacheKeys = (typeof CACHE_KEYS)[keyof typeof CACHE_KEYS];
+const store = new Map<string, unknown>();
 
-export const cache = new Map<CacheKeys, boolean>([[CACHE_KEYS.GOT_TWEETS, false]]);
+export const cache = {
+  get<T = unknown>(key: string): T | undefined {
+    return store.get(key) as T | undefined;
+  },
+  set(key: string, value: unknown) {
+    store.set(key, value);
+  },
+};

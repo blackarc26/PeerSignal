@@ -1,21 +1,12 @@
 import { Page } from "@playwright/test";
 
-export const listenNetworkRequests = async (page: Page) => {
-  // Listen to network requests
-  await page.route("**/*", (route) => {
-    const url = route.request().url();
-    // only log requests that includes SearchTimeline
-    if (url.includes("SearchTimeline")) {
-      /**
-       * Got some tweets, saving to file (if any)...
-       */
-    }
-
-    // block pictures and videos
-    if (url.includes(".jpg") || url.includes(".png") || url.includes(".mp4") || url.includes("format=jpg")) {
-      return route.abort();
-    }
-
-    route.continue();
+/**
+ * Hook for parity with the original pipeline. The actual SearchTimeline /
+ * TweetDetail responses are consumed inline in crawl() via page.waitForResponse,
+ * which also manages the GOT_TWEETS cache flag, so this stays a light listener.
+ */
+export function listenNetworkRequests(page: Page) {
+  page.on("response", () => {
+    // intentionally no-op: response handling happens in crawl()
   });
-};
+}

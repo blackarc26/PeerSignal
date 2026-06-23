@@ -1,12 +1,7 @@
 /**
- * Research — GPT analysis layer.
- *
- * Reads the merged dataset (tweets-data/research/dataset.csv), runs each tweet
- * through GPT to extract the structured analysis (raw emotional signal + deeper
- * insight), and writes analyzed.json (dashboard) + analyzed.csv (inspection).
- *
- * Resumable, topic-aware (uses the run's topic + goal as context), and resilient
- * to per-tweet failures.
+ * Research — GPT analysis layer. Reads dataset.csv, runs each tweet through GPT
+ * (raw emotional signal + deeper insight), writes analyzed.json + analyzed.csv.
+ * Resumable, topic-aware, resilient to per-tweet failures.
  *
  * Run:  npm run analyze
  */
@@ -135,7 +130,8 @@ async function main() {
   }
 
   const client = new OpenAI({ apiKey: OPENAI_API_KEY });
-  const systemPrompt = buildSystemPrompt(resolveTopic());
+  const topicText = resolveTopic();
+  const systemPrompt = buildSystemPrompt(topicText);
 
   const allTweets = readTweets();
   const existing = loadExisting();
@@ -150,16 +146,11 @@ async function main() {
     )
   );
 
-  if (!pending.length) {
-    console.info(chalk.green("Nothing to analyze — all tweets already processed.\n"));
-    return;
-  }
-
   const results: AnalyzedTweet[] = [...existing];
   let completed = 0;
   let failed = 0;
 
-  await runPool(pending, CONFIG.CONCURRENCY, async (tweet) => {
+  if (pending.length) await runPool(pending, CONFIG.CONCURRENCY, async (tweet) => {
     let analysis: TweetAnalysis;
     try {
       analysis = await analyzeTweet(client, systemPrompt, tweet);
@@ -184,7 +175,7 @@ async function main() {
   writeOutput(results);
   writeMeta({ analyzedAt: new Date().toISOString(), totalAnalyzed: results.length });
 
-  const relevant = results.filter((r) => r.analysis.relevant && r.analysis.personal_experience);
+  const relevant = results.filter((r) => r.analysis.relevant);
   console.info(
     chalk.bold.green(
       `\nDone. ${completed} analyzed (${failed} failed).\n` +

@@ -1,0 +1,44 @@
+{
+  "topic": "Why people stop celebrating birthdays",
+  "goal": "Understand the emotions and root causes behind it",
+  "queries": [
+    {
+      "phrase": "birthday (\"not excited\" OR \"no longer care\" OR \"lost the spark\" OR \"bored of it\" OR meh OR \"just another day\" OR #birthdaymeh) -giveaway -nft -horoscope"
+    },
+    {
+      "phrase": "birthday (\"too expensive\" OR \"can't afford\" OR \"money issues\" OR \"budget constraints\" OR \"financial stress\" OR \"cost of celebrations\" OR #birthdaybudget) -giveaway -nft -horoscope"
+    },
+    {
+      "phrase": "birthday (\"don't like crowds\" OR \"social pressure\" OR introverted OR \"avoid parties\" OR shy OR \"not a people person\" OR #birthdayanxiety) -giveaway -nft -horoscope"
+    },
+    {
+      "phrase": "birthday (\"work comes first\" OR \"family over friends\" OR \"life gets busy\" OR \"other commitments\" OR \"grown-up responsibilities\" OR \"not a priority\" OR #birthdaypriorities) -giveaway -nft -horoscope"
+    },
+    {
+      "phrase": "birthday (\"missing someone\" OR grieving OR \"no one to celebrate with\" OR loss OR \"sad memories\" OR \"reminds me of them\" OR #birthdaygrief) -giveaway -nft -horoscope"
+    }
+  ],
+  "lang": "en",
+  "perQuery": 10,
+  "anchor": [
+    "birthday"
+  ],
+  "location": "",
+  "within": 30,
+  "collectedAt": "2026-06-21T17:33:02.481Z",
+  "totalCollected": 193,
+  "queryYields": {
+    "birthday (\"not excited\" OR \"no longer care\" OR \"lost the spark\" OR \"bored of it\" OR meh OR \"just another day\" OR #birthdaymeh) -giveaway -nft -horoscope": 20,
+    "birthday (\"too expensive\" OR \"can't afford\" OR \"money issues\" OR \"budget constraints\" OR \"financial stress\" OR \"cost of celebrations\" OR #birthdaybudget) -giveaway -nft -horoscope": 20,
+    "birthday (\"don't like crowds\" OR \"social pressure\" OR introverted OR \"avoid parties\" OR shy OR \"not a people person\" OR #birthdayanxiety) -giveaway -nft -horoscope": 20,
+    "birthday (\"work comes first\" OR \"family over friends\" OR \"life gets busy\" OR \"other commitments\" OR \"grown-up responsibilities\" OR \"not a priority\" OR #birthdaypriorities) -giveaway -nft -horoscope": 20,
+    "birthday (\"missing someone\" OR grieving OR \"no one to celebrate with\" OR loss OR \"sad memories\" OR \"reminds me of them\" OR #birthdaygrief) -giveaway -nft -horoscope": 20,
+    "birthday (#jprogday050 OR #birthdayruined OR #jlr OR #egirl OR #cutecore OR #moothunt)": 20,
+    "birthday (\"just another day\" OR \"life gets busy\" OR \"not excited\" OR \"i love sirius\")": 20,
+    "birthday (meh OR \"happy birthday\" OR \"61 years\" OR \"much worse\")": 20,
+    "birthday (\"happy heavenly father's day\" OR \"my dad peter\" OR \"celebrating my birthday\" OR \"partying with my friends\")": 20
+  },
+  "analyzedAt": "2026-06-21T17:45:51.688Z",
+  "totalAnalyzed": 193,
+  "totalComments": 36
+}

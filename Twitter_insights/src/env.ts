@@ -13,7 +13,7 @@ export const {
   DEV_ACCESS_TOKEN: z.string().min(1).optional(),
   HEADLESS_MODE: z.boolean().default(true),
   ENABLE_EXPONENTIAL_BACKOFF: z.boolean().default(false),
-  // OpenAI / GPT — used by the birthday research analysis layer.
+  // OpenAI / GPT — used by the research analysis layer.
   OPENAI_API_KEY: z.string().min(1).optional(),
   OPENAI_MODEL: z.string().default("gpt-4o-mini"),
 });

@@ -1,9 +1,5 @@
 /**
  * Shared run configuration + output paths for the research pipeline.
- *
- * A "run" is one research session: a topic + a set of user-supplied search
- * queries. The web app (or a CLI user) writes a run config, then `collect` and
- * `analyze` read it so the whole pipeline is driven by the same inputs.
  */
 
 import * as fs from "fs";
@@ -17,21 +13,24 @@ export const DATASET_CSV = path.join(RESEARCH_DIR, "dataset.csv");
 export const ANALYZED_JSON = path.join(RESEARCH_DIR, "analyzed.json");
 export const ANALYZED_CSV = path.join(RESEARCH_DIR, "analyzed.csv");
 export const META_JSON = path.join(RESEARCH_DIR, "meta.json");
+export const EMBEDDINGS_JSON = path.join(RESEARCH_DIR, "embeddings.json");
+export const INSIGHTS_JSON = path.join(RESEARCH_DIR, "insights.json");
 
 export type RunQuery = { phrase: string; category?: string };
 
 export type RunConfig = {
-  /** What the user wants to research — used as analysis context. */
   topic: string;
-  /** The goal/intent of the research — sharpens query generation & analysis. */
   goal: string;
-  /** Exact phrases to search Twitter/X for (GPT-generated, user-approved). */
   queries: RunQuery[];
-  /** Language filter (e.g. "en"). "" disables it. */
   lang: string;
-  /** Target tweets per query. */
   perQuery: number;
   searchTab: "LATEST" | "TOP";
+  /** Core keyword(s) every query is anchored to (for expansion anchoring). */
+  anchor?: string[];
+  /** Search-time location filter, e.g. "London". Uses near:"..." within:. */
+  location?: string;
+  /** Radius in miles for the location filter (default 30). */
+  within?: number;
 };
 
 export const DEFAULT_RUN: Omit<RunConfig, "queries" | "topic" | "goal"> = {
@@ -53,6 +52,9 @@ export function readRunConfig(): RunConfig | null {
           lang: parsed.lang ?? DEFAULT_RUN.lang,
           perQuery: Number(parsed.perQuery) || DEFAULT_RUN.perQuery,
           searchTab: parsed.searchTab === "TOP" ? "TOP" : "LATEST",
+          anchor: Array.isArray(parsed.anchor) ? parsed.anchor : [],
+          location: typeof parsed.location === "string" ? parsed.location : "",
+          within: Number(parsed.within) || 30,
         };
       }
     }
@@ -73,10 +75,16 @@ export type RunMeta = {
   queries: RunQuery[];
   lang: string;
   perQuery: number;
+  anchor?: string[];
+  location?: string;
+  within?: number;
   collectedAt?: string;
   analyzedAt?: string;
   totalCollected?: number;
   totalAnalyzed?: number;
+  totalComments?: number;
+  /** Tweets collected per query phrase (after any broadening retry). */
+  queryYields?: Record<string, number>;
 };
 
 export function readMeta(): RunMeta | null {
