@@ -6,6 +6,18 @@ PeerSignal is a full-stack research tool that automates the entire qualitative r
 
 ---
 
+## Screenshots
+
+| New Research | Live Progress |
+|---|---|
+| ![New research modal](screenshots/new-research.png) | ![Research running](screenshots/researching.png) |
+
+| Insights Dashboard | Metrics Dashboard |
+|---|---|
+| ![Dashboard insights](screenshots/dashboard-insights.png) | ![Dashboard metrics](screenshots/dashboard-metrics.png) |
+
+---
+
 ## What it does
 
 1. **Query generation** — Describe your research topic in plain English. GPT drafts a set of targeted search queries optimized for finding personal-experience tweets.
