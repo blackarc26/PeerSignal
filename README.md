@@ -8,13 +8,17 @@ PeerSignal is a full-stack research tool that automates the entire qualitative r
 
 ## Screenshots
 
-| New Research | Live Progress |
-|---|---|
-| ![New research modal](screenshots/new-research.png) | ![Research running](screenshots/researching.png) |
+**Step 1 — Describe what you want to research**
+<img src="screenshots/new-research.png" width="100%" alt="New research modal" />
 
-| Insights Dashboard | Metrics Dashboard |
-|---|---|
-| ![Dashboard insights](screenshots/dashboard-insights.png) | ![Dashboard metrics](screenshots/dashboard-metrics.png) |
+**Step 2 — Watch it scrape X in real time, query by query**
+<img src="screenshots/researching.png" width="100%" alt="Research running with live query tracker" />
+
+**Step 3 — Explore top reasons, emotions, and insights**
+<img src="screenshots/dashboard-insights.png" width="100%" alt="Dashboard insights view" />
+
+**Step 4 — Drill into metrics: tweet volume, keyword breakdown, reply network**
+<img src="screenshots/dashboard-metrics.png" width="100%" alt="Dashboard metrics view" />
 
 ---
 
